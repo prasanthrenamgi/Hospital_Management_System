@@ -195,7 +195,7 @@ hospital-management-web/
 
 ## 👨‍💻Developers
 
-- **-Tarun Kumar** - Led the end-to-end design and development, managing both frontend and backend functionalities, database integration, and deployment.  
+- **-Renamgi Prasanth** - Led the end-to-end design and development, managing both frontend and backend functionalities, database integration, and deployment.  
 - **-Rakesh** - Assisted in development and contributed to enhancing system functionality and performance.
 
 ---
